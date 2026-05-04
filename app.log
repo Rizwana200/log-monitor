@@ -1,0 +1,6 @@
+INFO: Application started
+INFO: User logged in
+ERROR: Database connection failed
+INFO: Request processed
+FAILED: Payment not completed
+ERROR: Server crashed
